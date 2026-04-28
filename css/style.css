@@ -1,0 +1,77 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* CARD PRINCIPAL */
+.container {
+    background: white;
+    padding: 20px;
+    margin: 50px auto;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CAMPOS */
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO PADRÃO */
+button {
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BOTÃO SALVAR */
+button:hover {
+    opacity: 0.9;
+}
+
+/* LISTA */
+.lista-container {
+    margin-top: 20px;
+}
+
+/* ITEM */
+.item-insumo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+/* TEXTO */
+.item-insumo span {
+    font-size: 14px;
+}
+
+/* BOTÃO EXCLUIR */
+.btn-excluir {
+    background: #ff4d4d;
+    color: white;
+    padding: 5px 10px;
+}
+
+.btn-excluir:hover {
+    background: #cc0000;
+}
+
+/* BOTÃO VOLTAR */
+.btn-voltar {
+    background: #555;
+    color: white;
+    width: 100%;
+}

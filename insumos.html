@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insumos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Cadastro de Insumos</h2>
+
+    <input id="nome" placeholder="Nome">
+    <input id="tipo" placeholder="Tipo">
+    <input id="tamanho" placeholder="Tamanho">
+    <input id="material" placeholder="Material">
+    <input id="quantidade" type="number" placeholder="Quantidade">
+    <input id="minimo" type="number" placeholder="Estoque mínimo">
+
+    <button onclick="salvar()">Salvar</button>
+
+    <h3>Lista de Insumos</h3>
+
+    <div id="listaInsumos" class="lista-container"></div>
+
+    <!-- BOTÃO VOLTAR -->
+    <button class="btn-voltar" onclick="voltar()">Voltar</button>
+</div>
+
+<script src="js/insumos.js"></script>
+</body>
+</html>

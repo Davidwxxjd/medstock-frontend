@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Painel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Painel</h2>
+
+    <p id="usuario"></p>
+
+    <button onclick="window.location='insumos.html'">Insumos</button>
+    <button onclick="window.location='movimentacao.html'">Movimentação</button>
+    <button onclick="logout()">Sair</button>
+</div>
+
+<script>
+    let user = JSON.parse(localStorage.getItem("usuario"));
+
+    if (!user) {
+        window.location = "login.html";
+    }
+
+    document.getElementById("usuario").innerText = "Bem-vindo: " + user.nome;
+
+    function logout() {
+        localStorage.removeItem("usuario");
+        window.location = "login.html";
+    }
+</script>
+
+</body>
+</html>

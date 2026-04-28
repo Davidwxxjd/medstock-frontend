@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movimentação</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Movimentação</h2>
+
+    <select id="insumo"></select>
+
+    <input id="quantidade" type="number" placeholder="Quantidade">
+
+    <select id="tipo">
+        <option value="entrada">Entrada</option>
+        <option value="saida">Saída</option>
+    </select>
+
+    <input id="finalidade" placeholder="Finalidade">
+
+    <button onclick="registrar()">Registrar</button>
+
+    <button onclick="window.location='dashboard.html'">Voltar</button>
+</div>
+
+<script src="js/movimentacao.js"></script>
+</body>
+</html>
